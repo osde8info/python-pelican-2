@@ -1,5 +1,7 @@
+# pelican
+
 Title: Pelican on GitLab Pages!
-Date: 2016-03-25
+Date: 2026-03-25
 Category: GitLab
 Tags: pelican, gitlab
 Slug: pelican-on-gitlab-pages
